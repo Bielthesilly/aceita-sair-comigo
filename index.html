@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aceita Sair Comigo? ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<div class="card">
+
+<section id="tela1" class="active">
+<h1>❤️ Oi ❤️</h1>
+<p>Tenho uma pergunta muito importante...</p>
+<button onclick="proximaTela('tela2')">Continuar</button>
+</section>
+
+<section id="tela2">
+<h1>Você aceita sair comigo?</h1>
+
+<div class="botoes">
+<button onclick="proximaTela('tela3')">💖 Sim</button>
+<button id="nao">😅 Não</button>
+</div>
+</section>
+
+<section id="tela3">
+<h1>😍 Sabia que você diria sim!</h1>
+<p>Agora vamos organizar nosso encontro.</p>
+
+<button onclick="proximaTela('tela4')">
+Próximo
+</button>
+</section>
+
+<section id="tela4">
+
+<h1>🍽️ O que você quer comer?</h1>
+
+<div class="opcoes">
+
+<div class="food" onclick="escolherComida('Pizza 🍕')">
+🍕
+<span>Pizza</span>
+</div>
+
+<div class="food" onclick="escolherComida('Hambúrguer 🍔')">
+🍔
+<span>Hambúrguer</span>
+</div>
+
+<div class="food" onclick="escolherComida('Batata Frita McDonalds 🍟')">
+🍟
+<span>McDonald's</span>
+</div>
+
+<div class="food" onclick="escolherComida('Massas 🍝')">
+🍝
+<span>Massas</span>
+</div>
+
+<div class="food" onclick="escolherComida('Churrasco 🥩')">
+🥩
+<span>Churrasco</span>
+</div>
+
+</div>
+</section>
+
+<section id="tela5">
+
+<h1>📅 Escolha uma data</h1>
+
+<input type="date" id="data">
+
+<button onclick="salvarData()">
+Continuar
+</button>
+
+</section>
+
+<section id="tela6">
+
+<h1>⏰ Melhor horário?</h1>
+
+<button onclick="escolherHorario('Tarde 🌅')">
+🌅 Tarde
+</button>
+
+<button onclick="escolherHorario('Final da tarde 🌇')">
+🌇 Final da tarde
+</button>
+
+<button onclick="escolherHorario('Noite 🌙')">
+🌙 Noite
+</button>
+
+</section>
+
+<section id="tela7">
+
+<h1>❤️ Perfeito ❤️</h1>
+
+<p>
+Estou ansioso pelo nosso encontro!
+</p>
+
+<button onclick="enviarWhatsapp()">
+Enviar resposta
+</button>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
